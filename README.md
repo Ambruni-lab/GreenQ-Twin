@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GreenQ-Twin: Green AI Capstone
 
 An image-based classifier with energy and emissions tracking, plus a carbon-aware EV charging scheduler.
@@ -38,3 +39,6 @@ Results (accuracy, training energy in kgCO2e, latency) are written to `results/`
 - Quantum and neuromorphic components are not included in this version.
 - The grid profile is synthetic unless a real CSV is supplied.
 - Dataset source and license must be listed in the report.
+=======
+# GreenQ-Twin
+>>>>>>> 326ba6b6b764e750609a70606740d2f50995a395
