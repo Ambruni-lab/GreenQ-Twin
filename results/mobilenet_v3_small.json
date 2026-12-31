@@ -1,0 +1,10 @@
+{
+  "model": "mobilenet_v3_small",
+  "params": 1520931,
+  "val_accuracy": 0.9733,
+  "train_seconds": 63.1,
+  "kg_co2e_training": 0.0002723244523477198,
+  "eval_batch_latency_ms": 362.47,
+  "accuracy_per_kg_co2e": 3574.17,
+  "device": "cpu"
+}

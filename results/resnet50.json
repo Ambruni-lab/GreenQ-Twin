@@ -1,0 +1,10 @@
+{
+  "model": "resnet50",
+  "params": 23514179,
+  "val_accuracy": 1.0,
+  "train_seconds": 542.3,
+  "kg_co2e_training": 0.002179317990811671,
+  "eval_batch_latency_ms": 3302.77,
+  "accuracy_per_kg_co2e": 458.86,
+  "device": "cpu"
+}
